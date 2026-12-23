@@ -1,0 +1,15 @@
+{
+  "name": "courrier-admin",
+  "version": "1.0.0",
+  "description": "Application de gestion du courrier administratif (RBAC Chef de Service / Operateur de Saisie)",
+  "type": "commonjs",
+  "main": "server/index.js",
+  "scripts": {
+    "start":    "node server/index.js",
+    "reset":    "node server/reset.js",
+    "test:rbac": "node server/tests/e2e-rbac.js",
+    "test:sec":  "node server/tests/e2e-security.js",
+    "test:all":  "node server/tests/e2e-rbac.js && node server/tests/e2e-security.js"
+  },
+  "engines": { "node": ">=22.5.0" }
+}

@@ -1,0 +1,27 @@
+# Base de données SQLite et secrets — NE JAMAIS COMMITTER
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+server.log
+*.log
+
+# Variables d'environnement (créer .env.example pour les docs)
+.env
+.env.*
+!.env.example
+
+# Dépendances Node (zéro dans ce projet, par précaution)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.suo
+*.user

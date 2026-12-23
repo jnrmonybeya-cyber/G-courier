@@ -1,0 +1,10 @@
+{
+  "verdict": "CHANGES_REQUESTED",
+  "findings": [
+    "Filtres de registre accumulatifs (confirmed) : renderMails() fusionne les paramètres d'URL dans lastFilters sans jamais retirer une clé absente de la query. Passer par /courriers?status=EN_ATTENTE puis /courriers?direction=OUT cumule les deux filtres ; le lien sidebar /courriers nu ne les efface pas. Remplacer lastFilters intégralement depuis l'URL quand la query contient au moins une clé (clés absentes remises à vide).",
+    "Périmètre app.js toujours dépassé (confirmed) : l'import de ui.js en tête de fichier et l'affectation de state.routeTitle dans render() sortent du périmètre autorisé shell()/renderLoginOnly(). Les gardes et imports de vues sont inchangés, l'impact est purement formel ; faire valider explicitement l'écart ou repousser le plombage du titre dans shell().",
+    "Donut sans légende après changement de sémantique (confirmed) : les segments forment désormais une partition par statut (bleu = validés/en cours, corail = rejetés) alors que la charte et la liste Répartition associent bleu aux entrants et corail aux urgents. Aucune légende sous l'anneau n'explique l'écart. Ajouter une légende des segments ou aligner les libellés.",
+    "Carte promotionnelle du shell morte (confirmed) : chaque vue remplace immédiatement #aside (squelette puis contenu propre), donc la promo rôle-dépendante émise par shell() n'est jamais affichée. Supprimer le bloc du shell ou ne l'émettre que lorsqu'aucune vue ne fournit de panneau."
+  ],
+  "reviewDoc": "c:/Users/HP PROBOOK LAPTOP I7/Desktop/courier/.agents/tasks/ui-redesign-3col/2026-12-21-204346-review.md"
+}
